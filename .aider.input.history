@@ -16,3 +16,29 @@
 +- The solution must compile cleanly with g++-13 and handle all edge cases
 +- Focus on correctness first, then efficiency
 +- Do NOT modify anything inside the submit_acmoj/ directory
+
+# 2026-07-10 18:55:50.343757
++Your previous attempt got this feedback:
++
++{"abort_url": null, "code_url": "/OnlineJudge/api/v1/submission/829416/code", "created_at": "2026-07-11T02:55:15.143873", "details": {"groups": [], "message": "runtime error: Program exited with status 2: /main.cpp: In member function 'void BPlusTree::insert(const Key&)':\n/main.cpp:135:13: error: 'insert_non_full' was not declared in this scope\n  135 |             insert_non_full(root_page, k);\n      |             ^~~~~~~~~~~~~~~\n/main.cpp:137:13: error: 'insert_non_full' was not declared in this scope\n  137 |             insert_non_full(root_page, k);\n      |             ^~~~~~~~~~~~~~~\nmake[2]: *** [CMakeFiles/code.dir/build.make:79: CMakeFiles/code.dir/main.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:87: CMakeFiles/code.dir/all] Error 2\nmake: *** [Makefile:91: all] Error 2", "resource_usage": null, "result": "compile_error", "score": 0.0}, "friendly_name": "PhilipeZup", "html_url": "/OnlineJudge/code/829416/", "id": 829416, "language": "git", "memory_bytes": null, "message": "runtime error: Program exited with status 2: /main.cpp: In member function 'void BPlusTree::insert(const Key&)':\n/main.cpp:135:13: error: 'insert_non_full' was not declared in this scope\n  135 |             insert_non_full(root_page, k);\n      |             ^~~~~~~~~~~~~~~\n/main.cpp:137:13: error: 'insert_non_full' was not declared in this scope\n  137 |             insert_non_full(root_page, k);\n      |             ^~~~~~~~~~~~~~~\nmake[2]: *** [CMakeFiles/code.dir/build.make:79: CMakeFiles/code.dir/main.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:87: CMakeFiles/code.dir/all] Error 2\nmake: *** [Makefile:91: all] Error 2", "problem": {"html_url": "/OnlineJudge/problem/2697", "id": 2697, "submit_url": "/OnlineJudge/api/v1/problem/2697/submit", "title": "\u6587\u4ef6\u5b58\u50a8\u6d4b\u8bd5 for Ticket-System-2025", "url": "/OnlineJudge/api/v1/problem/2697"}, "public": false, "score": 0, "should_auto_reload": false, "should_show_score": true, "status": "compile_error", "time_msecs": null}
++
++Analyze the feedback and fix the code:
++- If it's a compile error: fix syntax/include issues
++- If it's a wrong answer: fix logic errors, check edge cases
++- If it's a TLE: optimize algorithm or data structures
++- If it's a runtime error: fix memory issues, out-of-bounds, etc.
++
++Do NOT modify anything inside the submit_acmoj/ directory.
+
+# 2026-07-10 18:55:50.344457
++Your previous attempt got this feedback:
++
++{"abort_url": null, "code_url": "/OnlineJudge/api/v1/submission/829416/code", "created_at": "2026-07-11T02:55:15.143873", "details": {"groups": [], "message": "runtime error: Program exited with status 2: /main.cpp: In member function 'void BPlusTree::insert(const Key&)':\n/main.cpp:135:13: error: 'insert_non_full' was not declared in this scope\n  135 |             insert_non_full(root_page, k);\n      |             ^~~~~~~~~~~~~~~\n/main.cpp:137:13: error: 'insert_non_full' was not declared in this scope\n  137 |             insert_non_full(root_page, k);\n      |             ^~~~~~~~~~~~~~~\nmake[2]: *** [CMakeFiles/code.dir/build.make:79: CMakeFiles/code.dir/main.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:87: CMakeFiles/code.dir/all] Error 2\nmake: *** [Makefile:91: all] Error 2", "resource_usage": null, "result": "compile_error", "score": 0.0}, "friendly_name": "PhilipeZup", "html_url": "/OnlineJudge/code/829416/", "id": 829416, "language": "git", "memory_bytes": null, "message": "runtime error: Program exited with status 2: /main.cpp: In member function 'void BPlusTree::insert(const Key&)':\n/main.cpp:135:13: error: 'insert_non_full' was not declared in this scope\n  135 |             insert_non_full(root_page, k);\n      |             ^~~~~~~~~~~~~~~\n/main.cpp:137:13: error: 'insert_non_full' was not declared in this scope\n  137 |             insert_non_full(root_page, k);\n      |             ^~~~~~~~~~~~~~~\nmake[2]: *** [CMakeFiles/code.dir/build.make:79: CMakeFiles/code.dir/main.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:87: CMakeFiles/code.dir/all] Error 2\nmake: *** [Makefile:91: all] Error 2", "problem": {"html_url": "/OnlineJudge/problem/2697", "id": 2697, "submit_url": "/OnlineJudge/api/v1/problem/2697/submit", "title": "\u6587\u4ef6\u5b58\u50a8\u6d4b\u8bd5 for Ticket-System-2025", "url": "/OnlineJudge/api/v1/problem/2697"}, "public": false, "score": 0, "should_auto_reload": false, "should_show_score": true, "status": "compile_error", "time_msecs": null}
++
++Analyze the feedback and fix the code:
++- If it's a compile error: fix syntax/include issues
++- If it's a wrong answer: fix logic errors, check edge cases
++- If it's a TLE: optimize algorithm or data structures
++- If it's a runtime error: fix memory issues, out-of-bounds, etc.
++
++Do NOT modify anything inside the submit_acmoj/ directory.
